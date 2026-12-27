@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Rendered outputs & build caches
+out/
+dist/
+build/
+.remotion/
+
+# Video source downloaded automatically in CI (never committed)
+public/*.mp4
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local

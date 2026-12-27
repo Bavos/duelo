@@ -1,0 +1,25 @@
+{
+  "name": "temple-duel-blockbuster",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Edição cinematográfica blockbuster em Remotion (1080x1920, 30fps, 15s) sobre public/video_1.mp4",
+  "scripts": {
+    "studio": "remotion studio",
+    "dev": "remotion studio",
+    "render": "node scripts/render.mjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.242",
+    "@remotion/cli": "4.0.242",
+    "@remotion/renderer": "4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.242"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^18.3.1",
+    "typescript": "^5.7.2"
+  }
+}
